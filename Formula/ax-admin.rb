@@ -5,7 +5,6 @@
 class AxAdmin < Formula
   desc "Admin app for headless ax servers"
   homepage "https://getax.wenneker.io"
-  version "2026.3.0"
   license "MIT"
 
   on_macos do

@@ -5,7 +5,6 @@
 class Ax < Formula
   desc "Headless code intelligence, memory and policy server for coding agents"
   homepage "https://getax.wenneker.io"
-  version "2026.3.0"
   license "MIT"
 
   on_macos do
